@@ -1,4 +1,4 @@
-# Alchemyst DevOps Internship Assignment
+# Distributed inference system
 
 Distributed inference system using the **iii worker mesh** deployed across AWS EC2 instances in a private subnet. Workers communicate via WebSocket RPC through the iii engine. The inference endpoint is exposed publicly through an nginx API gateway.
 
